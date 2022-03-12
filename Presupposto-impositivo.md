@@ -1,0 +1,12 @@
+Il presupposto della TARI è il possesso o la detenzione a qualsiasi titolo di locali o di aree scoperte operative suscettibili di produrre rifiuti urbani [[art. 1, comma 641, legge n. 147 del 2013]].
+  
+Al riguardo, la Corte di Cassazione ha in più occasioni evidenziato come ciò che rileva ai fini del sorgere dell’obbligo tributario è la ==potenzialità del locale o dell’area a produrre rifiuti==, precisando che la semplice mancata utilizzazione, di fatto, dei locali o delle aree, che dipenda da una decisione soggettiva dell’occupante, non è sufficiente per escludere la debenza della TARI. Occorre, invece, a tal[]() fine, che il contribuente provi l’inidoneità del locale o dell’area a produrre i rifiuti in ragione delle sue oggettive condizioni d'inutilizzabilità.
+
+Secondo un consolidato orientamento giurisprudenziale, in particolare, la presenza alternativa dell’arredo o di una sola utenza di rete è sufficiente a far sorgere il presupposto impositivo sulla base di una presunzione semplice − valida quindi fino a prova contraria a carico del contribuente − di utilizzazione dell’immobile e di conseguente attitudine alla produzione di rifiuti. Conseguentemente, ai fini dell’esclusione dal tributo, si ritiene necessaria la contemporanea assenza sia dell’arredo sia di tutte le utenze. Il comune può comunque introdurre, con proprio regolamento, altri indici che integrino la presunzione di imponibilità, purché concretamente rivelatori dell’uso dell’immobile.
+
+Sono assoggettate alla TARI anche le pertinenze dei locali adibiti a civile abitazione, le quali sono ricomprese “utenza domestica” rilevante ai fini dell’applicazione della TARI. 
+La corretta modalità di tassazione delle pertinenze dei locali adibiti a civile abitazione consiste, quindi, nel sommare la relativa superficie a quella dell’alloggio, in modo tale che essa confluisca nel calcolo della quota fissa della tariffa dovuta per ciascuna utenza domestica.
+
+Alla quota fissa così calcolata deve essere, poi, aggiunta la quota variabile che è, invece, costituita da un valore assoluto, rapportato al numero degli occupanti ma non ai metri quadrati dell’utenza.
+
+Sono, invece, escluse dal presupposto impositivo della TARI le aree scoperte pertinenziali o accessorie a locali tassabili, non operative, e le aree comuni condominiali di cui all'art. 1117 del codice civile che non siano detenute o possedute in via esclusiva [[art. 1, comma 641, legge n. 147 del 2013]]
