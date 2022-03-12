@@ -9,7 +9,7 @@ I comuni che hanno realizzato sistemi di misurazione puntuale della quantità di
 
            
 
-### [Presupposto impositivo]
+### [[Presupposto impositivo]]
 
 
 ### [[Soggetti passivi]]
