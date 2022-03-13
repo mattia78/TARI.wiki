@@ -10,6 +10,7 @@ I comuni che hanno realizzato sistemi di misurazione puntuale della quantità di
            
 
 ### [[Presupposto impositivo]]
+Potenzialità del locale o dell’area a produrre rifiuti
 
 
 ### [[Soggetti passivi]]
