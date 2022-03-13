@@ -14,6 +14,7 @@ Potenzialità del locale o dell’area a produrre rifiuti
 Presunzione semplice  
 Pertinenze  
 Quota fissa e quota variabile  
+Aree scoperte pertinenziali o accessorie a locali tassabili, non operative, e aree comuni condominiali 
 
 
 
